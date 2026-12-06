@@ -73,9 +73,9 @@ Migrate www.jasonyu-explorations.com off Squarespace to a free, self-maintained 
   Website subscription cancelled; it'll stop (not auto-renew) around Jan 3, 2027,
   which is moot since the live site is fully on GitHub Pages already. Domain
   untouched, no transfer needed ($20/yr is already a fair/non-marked-up rate).
-- **Still outstanding:** #5 Let's Connect / contact form decision (low priority,
-  original Squarespace form never carried over — options are Formspree free tier
-  or just linking LinkedIn/email).
+- **#5 Let's Connect / contact form — DONE.** Turned out About page still had a
+  live dead link (`/contact-me`, 404) left over from June's page removal. Decided
+  against a Formspree form for a low-traffic personal blog; repointed the link to
+  LinkedIn instead. Verified live.
 
-## Status: migration fully complete, DNS live, Squarespace cancelled
-Only remaining open item is the contact-form decision (#5), which is optional.
+## Status: migration fully complete — DNS live, Squarespace cancelled, no open items
