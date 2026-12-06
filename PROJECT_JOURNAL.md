@@ -62,6 +62,20 @@ Migrate www.jasonyu-explorations.com off Squarespace to a free, self-maintained 
   returns 200 with a valid cert; old subpath URL now 301-redirects to the custom domain.
   Re-enabled `https_enforced` on Pages (GitHub resets it to false whenever a new
   custom domain is set).
-- **Still outstanding:** #5 Let's Connect / contact form decision, #6 cancel the
-  Squarespace *website* subscription (keep the domain registration — it's billed
-  separately; no MX/email records on this domain so no email risk).
+- **#6 Cancel Squarespace subscription — DONE.** Confirmed the website plan
+  ("Basic," $228/yr) and the domain registration are genuinely billed separately —
+  Squarespace's "Free custom domain" plan perk was a red herring; the domain has its
+  own standalone registration, confirmed via the account's top-level **Domains** tab
+  (the authoritative view — registry expiration **Jan 9, 2028**, $20/yr, auto-renew/
+  WHOIS-privacy/domain-lock all on). A different "Domains" sub-tab nested under the
+  Website product showed a slightly different date (Dec 25, 2027) and caused
+  confusion — that one is just the site's view into it, not the source of truth.
+  Website subscription cancelled; it'll stop (not auto-renew) around Jan 3, 2027,
+  which is moot since the live site is fully on GitHub Pages already. Domain
+  untouched, no transfer needed ($20/yr is already a fair/non-marked-up rate).
+- **Still outstanding:** #5 Let's Connect / contact form decision (low priority,
+  original Squarespace form never carried over — options are Formspree free tier
+  or just linking LinkedIn/email).
+
+## Status: migration fully complete, DNS live, Squarespace cancelled
+Only remaining open item is the contact-form decision (#5), which is optional.
