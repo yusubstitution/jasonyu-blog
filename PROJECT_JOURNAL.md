@@ -53,7 +53,15 @@ Migrate www.jasonyu-explorations.com off Squarespace to a free, self-maintained 
   to the monorepo's root `.gitignore`.
 - Verified `hugo` (v0.163.1, Homebrew) builds the site cleanly from `site/` — 31 pages,
   no errors, one deprecation warning (`languageCode` → `locale`, cosmetic, not fixed).
-- **Still outstanding from the original remaining-steps list:** #4 DNS cutover to
-  `www.jasonyu-explorations.com` (no `CNAME` file in the repo yet, site is still only
-  on the `yusubstitution.github.io/jasonyu-blog` subpath), #5 Let's Connect / contact
-  form decision, #6 cancel Squarespace (blocked on #4).
+- **#4 DNS cutover — DONE.** Jason deleted the "Squarespace Defaults" DNS preset and
+  added custom records: `A @ → 198.49.23.145` (apex unchanged, still Squarespace) and
+  `CNAME www → yusubstitution.github.io` (new). Custom domain set on GitHub Pages via
+  `gh api -X PUT repos/.../pages -f cname=www.jasonyu-explorations.com`, `CNAME` file
+  added to `site/static/`, pushed to `main`. DNS propagated within minutes; GitHub
+  issued the HTTPS cert almost immediately. Verified: `https://www.jasonyu-explorations.com/`
+  returns 200 with a valid cert; old subpath URL now 301-redirects to the custom domain.
+  Re-enabled `https_enforced` on Pages (GitHub resets it to false whenever a new
+  custom domain is set).
+- **Still outstanding:** #5 Let's Connect / contact form decision, #6 cancel the
+  Squarespace *website* subscription (keep the domain registration — it's billed
+  separately; no MX/email records on this domain so no email risk).
