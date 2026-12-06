@@ -41,3 +41,19 @@ Migrate www.jasonyu-explorations.com off Squarespace to a free, self-maintained 
 - Footer: rotating quotes pulled from Jason's own posts (config: [[params.quotes]]
   in hugo.toml, random start, 8s fade rotation). Replaced redundant LinkedIn icon.
 - Added prev/next article navigation on posts (earlier today).
+
+### 2026-12-06 — Brought into the monorepo as project 15
+- Repo + Pages deploy already existed and were live (steps 1–3 of "Remaining steps"
+  above were done at some point after June — confirmed via `gh api .../pages` and
+  `gh run list`: latest successful deploy 2026-07-20, 9 posts now live, up from 8).
+- Cloned `yusubstitution/jasonyu-blog` into `15 - Personal Blog/` here so it shows up
+  as a normal project folder. It keeps its own `.git`/remote (same pattern as
+  `12 - Melodica Music Arranger` and `13 - Gods Eye View`), so it's gitignored from
+  the monorepo rather than double-tracked — see `/15 - Personal Blog/` entry added
+  to the monorepo's root `.gitignore`.
+- Verified `hugo` (v0.163.1, Homebrew) builds the site cleanly from `site/` — 31 pages,
+  no errors, one deprecation warning (`languageCode` → `locale`, cosmetic, not fixed).
+- **Still outstanding from the original remaining-steps list:** #4 DNS cutover to
+  `www.jasonyu-explorations.com` (no `CNAME` file in the repo yet, site is still only
+  on the `yusubstitution.github.io/jasonyu-blog` subpath), #5 Let's Connect / contact
+  form decision, #6 cancel Squarespace (blocked on #4).
