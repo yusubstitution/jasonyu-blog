@@ -57,4 +57,4 @@ In addition, I worked in the Global Strategy Group, which is an internal consult
 
 Outside of work, I enjoy playing music with my daughter, especially as we learn how to play a variety of simple and fun instruments (harmonica, ukulele, cajon, melodica, Chinese bamboo flute). Also, on the weekends I also enjoy refining my repertoire of “night market” street food recipes. Finally, I prioritize my health and fitness, and I am currently focusing on the “centenarian decathlon” as described by Peter Attia. 
 
-## [Open to connecting﻿ on innovative projects in the retail and AI space →](/contact-me)
+## [Open to connecting﻿ on innovative projects in the retail and AI space →](https://www.linkedin.com/in/jasoncyu/)
